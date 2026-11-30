@@ -147,31 +147,38 @@ Metasploitable 2 – Authorized Lab Target
 
 
 
-Step 4: OS Detection
+## Step 4: OS Detection
+
 In this step, Zenmap is used to identify the operating system of the Metasploitable 2 target machine.
 
-Target IP
+## Target IP
 192.168.126.131
 
-Profile
+## Profile
 OS Detection
 
-Command
+## Command
+
 nmap -O 192.168.126.131
 
-Steps
-Open Zenmap.
-Enter 192.168.126.131 in the Target field.
-Select the OS detection profile or use the command nmap -O 192.168.126.131.
-Click the Scan button.
-Check the Nmap Output tab for OS information.
-Purpose
+## Steps
+
+1. Open Zenmap.
+2. Enter 192.168.126.131 in the **Target** field.
+3. Select the OS detection profile or use the command nmap -O 192.168.126.131.
+4. Click the Scan button.
+5. Check the Nmap Output tab for OS information.
+   
+## Purpose
+
 To identify the operating system running on the target machine.
 
-Result
+## Result
+
 Zenmap attempts to identify the operating system and provides the detected OS information.
 
-Target
+## Target
+
 Metasploitable 2 – Authorized Lab Target
 
 
@@ -180,29 +187,37 @@ Metasploitable 2 – Authorized Lab Target
 
 
 
-Step 5: Regular Scan
+## Step 5: Regular Scan
+
 In this step, Zenmap is used to perform a regular Nmap scan on the Metasploitable 2 target.
 
-Target IP
+## Target IP
+
 192.168.126.131
 
-Profile
+## Profile
+
 Regular Scan
 
-Steps
-Open Zenmap.
-Enter 192.168.126.131 in the Target field.
-Select Regular Scan from the Profile dropdown.
-Click the Scan button.
-Wait for the scan to complete.
-Check the Nmap Output and Ports/Hosts tabs.
-Purpose
+## Steps
+
+1. Open Zenmap.
+2. Enter 192.168.126.131 in the Target field.
+3. Select Regular Scan from the Profile dropdown.
+4. Click the Scan button.
+5. Wait for the scan to complete.
+6. Check the Nmap Output and Ports/Hosts tabs.
+   
+## Purpose
+
 To identify open ports and the services available on the target machine using the default Nmap scanning method.
 
-Result
+## Result
+
 The Regular Scan displays the open ports and available services detected on the Metasploitable 2 target.
 
-Target
+## Target
+
 Metasploitable 2 – Authorized Lab Target
 
 
@@ -216,29 +231,37 @@ Metasploitable 2 – Authorized Lab Target
 
 
 
-Step 6: Quick Scan Plus
+## Step 6: Quick Scan Plus
+
 In this step, Zenmap is used to perform a Quick Scan Plus on the Metasploitable 2 target to quickly identify commonly used open ports and services.
 
-Target IP
+## Target IP
+
 192.168.126.131
 
-Profile
+## Profile
+
 Quick Scan Plus
 
-Steps
-Open Zenmap.
-Enter 192.168.126.131 in the Target field.
-Select Quick Scan Plus from the Profile dropdown.
-Click the Scan button.
-Wait for the scan to complete.
-Check the Nmap Output and Ports/Hosts tabs.
-Purpose
+## Steps
+
+1. Open Zenmap.
+2. Enter 192.168.126.131 in the Target field.
+3. Select Quick Scan Plus from the Profile dropdown.
+4. Click the Scan button.
+5. Wait for the scan to complete.
+6. Check the Nmap Output and Ports/Hosts tabs.
+   
+## Purpose
+
 To quickly identify open ports and available services on the target machine.
 
-Result
+## Result
+
 Zenmap displays the detected open ports and services on the Metasploitable 2 target.
 
-Target
+## Target
+
 Metasploitable 2 – Authorized Lab Target
 
 
@@ -262,30 +285,45 @@ Metasploitable 2 – Authorized Lab Target
 
 
 
-Step 7: Scan Results Analysis
+## Step 7: Scan Results Analysis
+
 In this step, the results obtained from different Zenmap scans are reviewed and analyzed to understand the target system.
 
-Target IP
+## Target IP
+
 192.168.126.131
 
-Analysis
-The target host was successfully detected and found to be active.
-Multiple open ports were identified.
-Running network services were detected.
-Service and version information was obtained.
-The operating system was identified as a Linux-based system.
-Different Zenmap scan profiles provided different levels of network information.
-Purpose
+## Analysis
+
+- The target host was successfully detected and found to be active.
+- Multiple open ports were identified.
+- Running network services were detected.
+- Service and version information was obtained.
+- The operating system was identified as a Linux-based system.
+- Different Zenmap scan profiles provided different levels of network information.
+
+  
+## Purpose
+
 To analyze the scan results and understand the open ports, services, and operating system information of the Metasploitable 2 target.
 
-Result
+## Result
+
 The Zenmap scans successfully provided useful information about the Metasploitable 2 target and its network services.
 
-Result Summary
+
+
+## Result Summary
+
+
 Using Zenmap GUI, the target was successfully scanned. The scan displayed the open ports, running services, and service details of the target system. The results were analyzed through the Zenmap graphical interface.
 
-Conclusion
+## Conclusion
+
+
 Using Zenmap GUI, the target system was successfully scanned. The scan helped identify open ports and running services, providing basic information about the target's network security.
 
-Regards
-Tejas Dodiya Cyber Security Student
+## Regards
+
+
+Yash Ganorkar Cyber Security Student
