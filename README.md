@@ -24,12 +24,12 @@ Zenmap is the graphical user interface (GUI) for Nmap, a network scanning and se
 In this step, Zenmap is opened and the IP address of the Metasploitable 2 target machine is entered for scanning.
 
 ## Target IP
-192.168.126.131
+192.168.124.133
 
 ## Steps
 
 1. Open Zenmap from the Applications menu.
-2. Enter 192.168.126.131 in the Target field.
+2. Enter 192.168.124.133 in the Target field.
 3. Select Ping scan from the Profile dropdown.
 4. Click the Scan button.
 5. Wait for the scan to complete and check the result.
@@ -40,7 +40,7 @@ To verify that the Metasploitable 2 target machine is active and reachable on th
 
 ## Expected Result
 
-Zenmap should display that the target host 192.168.126.131 is up.
+Zenmap should display that the target host 192.168.124.133 is up.
 
 ## Result
 
@@ -55,14 +55,14 @@ The Metasploitable 2 target was successfully identified and found to be reachabl
 In this step, Zenmap is used to perform a quick scan of the Metasploitable 2 target to identify commonly used open ports and services.
 
 ## Target IP
-192.168.126.131
+192.168.124.133
 
 ## Profile
 Quick Scan
 
 ## Steps
 1. Open Zenmap.
-2. Enter 192.168.126.131 in the Target field.
+2. Enter 192.168.124.133 in the Target field.
 3. Select Quick Scan from the Profile dropdown.
 4. Click the Scan button.
 5. Wait for the scan to complete.
@@ -92,7 +92,7 @@ Metasploitable 2 – Authorized Lab Target
 In this step, Zenmap is used to perform an intense scan to collect detailed information about the Metasploitable 2 target.
 
 ## Target IP
-192.168.126.131
+192.168.124.133
 
 ## Profile
 Intense Scan
@@ -100,7 +100,7 @@ Intense Scan
 ## Steps
 
 1. Open Zenmap.
-2. Enter 192.168.126.131 in the Target field.
+2. Enter 192.168.124.133 in the Target field.
 3. Select Intense Scan from the Profile dropdown.
 4. Click the Scan button.
 5. Wait for the scan to complete.
@@ -152,22 +152,22 @@ Metasploitable 2 – Authorized Lab Target
 In this step, Zenmap is used to identify the operating system of the Metasploitable 2 target machine.
 
 ## Target IP
-192.168.126.131
+192.168.124.133
 
 ## Profile
 OS Detection
 
 ## Command
 
-nmap -O 192.168.126.131
+nmap -O 192.168.124.133
 
 ## Steps
 
 1. Open Zenmap.
-2. Enter 192.168.126.131 in the **Target** field.
-3. Select the OS detection profile or use the command nmap -O 192.168.126.131.
-4. Click the Scan button.
-5. Check the Nmap Output tab for OS information.
+2. Enter 192.168.124.133 in the **Target** field.
+3. Select the OS detection profile or use the command nmap -O 192.168.124.133.
+4. Click the **Scan** button.
+5. Check the **Nmap Output** tab for OS information.
    
 ## Purpose
 
@@ -193,7 +193,7 @@ In this step, Zenmap is used to perform a regular Nmap scan on the Metasploitabl
 
 ## Target IP
 
-192.168.126.131
+192.168.124.133
 
 ## Profile
 
@@ -202,11 +202,11 @@ Regular Scan
 ## Steps
 
 1. Open Zenmap.
-2. Enter 192.168.126.131 in the Target field.
-3. Select Regular Scan from the Profile dropdown.
-4. Click the Scan button.
+2. Enter 192.168.124.133 in the **Target** field.
+3. Select **Regular Scan** from the **Profile**  dropdown.
+4. Click the **Scan**  button.
 5. Wait for the scan to complete.
-6. Check the Nmap Output and Ports/Hosts tabs.
+6. Check the **Nmap Output** and **Ports/Hosts** tabs.
    
 ## Purpose
 
@@ -237,7 +237,7 @@ In this step, Zenmap is used to perform a Quick Scan Plus on the Metasploitable 
 
 ## Target IP
 
-192.168.126.131
+192.168.124.133
 
 ## Profile
 
@@ -246,11 +246,11 @@ Quick Scan Plus
 ## Steps
 
 1. Open Zenmap.
-2. Enter 192.168.126.131 in the Target field.
-3. Select Quick Scan Plus from the Profile dropdown.
-4. Click the Scan button.
+2. Enter 192.168.124.133  in the **Target**  field.
+3. Select **Quick Scan Plus** from the **Profile**  dropdown.
+4. Click the  **Scan**  button.
 5. Wait for the scan to complete.
-6. Check the Nmap Output and Ports/Hosts tabs.
+6. Check the **Nmap Output** and **Ports/Hosts** tabs.
    
 ## Purpose
 
@@ -291,7 +291,7 @@ In this step, the results obtained from different Zenmap scans are reviewed and 
 
 ## Target IP
 
-192.168.126.131
+192.168.124.133
 
 ## Analysis
 
